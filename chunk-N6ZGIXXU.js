@@ -1,0 +1,1 @@
+import{D as r,k as t,r as s,u as o}from"./chunk-DJRDBJSO.js";function d(i,l){let e=o(!1),a=t(s);return r(()=>{let n=new IntersectionObserver(([c])=>e.set(c.isIntersecting),{threshold:l});n.observe(i().nativeElement),a.onDestroy(()=>n.disconnect())}),e.asReadonly()}export{d as a};
